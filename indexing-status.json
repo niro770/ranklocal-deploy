@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T16:07:34Z",
+  "last_updated": "2026-11-29T16:11:11Z",
   "urls": {
     "https://ranklocall.com/": {
       "verdict": "PASS",
@@ -28,7 +28,7 @@
     "https://ranklocall.com/website-seo/": {
       "verdict": "NEUTRAL",
       "last_crawled": null,
-      "coverage": "URL is unknown to Google",
+      "coverage": "Discovered - currently not indexed",
       "indexing_state": "INDEXING_STATE_UNSPECIFIED"
     },
     "https://ranklocall.com/reputation-management/": {
@@ -93,7 +93,7 @@
     },
     "https://ranklocall.com/pay-per-call-dentists/": {
       "verdict": "PASS",
-      "last_crawled": "2026-11-01T04:25:22Z",
+      "last_crawled": "2026-11-29T02:16:08Z",
       "coverage": "Submitted and indexed",
       "indexing_state": "INDEXING_ALLOWED"
     },
@@ -117,7 +117,7 @@
     },
     "https://ranklocall.com/pay-per-call-locksmiths/": {
       "verdict": "PASS",
-      "last_crawled": "2026-11-16T21:18:58Z",
+      "last_crawled": "2026-11-28T06:39:39Z",
       "coverage": "Submitted and indexed",
       "indexing_state": "INDEXING_ALLOWED"
     },
@@ -170,10 +170,10 @@
       "indexing_state": "INDEXING_ALLOWED"
     },
     "https://ranklocall.com/tools/local-seo-audit/": {
-      "verdict": "PASS",
+      "verdict": "NEUTRAL",
       "last_crawled": "2026-07-22T04:25:08Z",
-      "coverage": "Submitted and indexed",
-      "indexing_state": "INDEXING_ALLOWED"
+      "coverage": "Crawled - currently not indexed",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED"
     },
     "https://ranklocall.com/tools/market-domination-planner/": {
       "verdict": "PASS",
