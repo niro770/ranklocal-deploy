@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T08:54:40Z",
+  "last_updated": "2026-12-04T15:50:14Z",
   "urls": {
     "https://ranklocall.com/": {
       "verdict": "PASS",
@@ -236,10 +236,9 @@
       "indexing_state": "INDEXING_STATE_UNSPECIFIED"
     },
     "https://ranklocall.com/blog/pay-per-call-vs-google-ads/": {
-      "verdict": "NEUTRAL",
-      "last_crawled": "2026-07-20T14:10:04Z",
-      "coverage": "Crawled - currently not indexed",
-      "indexing_state": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "ERROR",
+      "last_crawled": null,
+      "coverage": "API error 500"
     },
     "https://ranklocall.com/blog/pay-per-call-roi-tips/": {
       "verdict": "PASS",
