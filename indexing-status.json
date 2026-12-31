@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T15:01:29Z",
+  "last_updated": "2026-12-31T15:14:21Z",
   "urls": {
     "https://ranklocall.com/": {
       "verdict": "PASS",
@@ -28,12 +28,12 @@
     "https://ranklocall.com/website-seo/": {
       "verdict": "NEUTRAL",
       "last_crawled": null,
-      "coverage": "URL is unknown to Google",
+      "coverage": "Discovered - currently not indexed",
       "indexing_state": "INDEXING_STATE_UNSPECIFIED"
     },
     "https://ranklocall.com/reputation-management/": {
       "verdict": "PASS",
-      "last_crawled": "2026-11-01T06:54:05Z",
+      "last_crawled": "2026-12-31T11:21:16Z",
       "coverage": "Submitted and indexed",
       "indexing_state": "INDEXING_ALLOWED"
     },
@@ -81,7 +81,7 @@
     },
     "https://ranklocall.com/pay-per-call-roofing/": {
       "verdict": "PASS",
-      "last_crawled": "2026-09-22T05:58:20Z",
+      "last_crawled": "2026-12-31T08:41:19Z",
       "coverage": "Submitted and indexed",
       "indexing_state": "INDEXING_ALLOWED"
     },
